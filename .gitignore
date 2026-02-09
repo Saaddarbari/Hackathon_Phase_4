@@ -43,3 +43,5 @@ Thumbs.db
 *.log
 docker-compose.override.yml
 .vercel
+*.env.production
+backend/.env
